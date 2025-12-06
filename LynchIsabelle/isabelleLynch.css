@@ -1,0 +1,413 @@
+// CSS Document - Isabelle Lynch T00264026 - 04/12/2025
+*{
+margin:0;
+padding:0;
+}
+
+html, body {
+font-family: 'Playfair Display', serif;
+width:75VW;
+margin:auto;
+background-color: #FFFAFA;
+color: #333;
+}
+
+#logout,
+#showFilters,
+#resetButton,
+#graphs{
+font-size:1.2em;
+}
+
+td, th{
+font-weight:200;
+font-size:1.2em;
+}
+
+nav {
+background-color: #FFC0CB;
+color:#FFFFFF;
+padding:2%;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+margin:3% auto 3% auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+nav div{
+width:30%;
+display:flex;
+justify-content:space-around;
+align-items:right;
+}
+
+nav div button{
+width:40%;
+}
+
+canvas{ 
+max-width:50VW;
+max-height:50VH; 
+margin-left:25VW;
+margin-right:25VW;
+}
+
+#container{
+display:flex;
+height:50VH;
+justify-content:space-between;
+margin:3% auto 5% auto;
+}
+
+#tableContainer{
+overflow-y: auto; 
+border-radius: 1em;           
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+height:100%;
+flex:2.8;
+background-color: #ffffff;
+}
+
+#formContainer{
+background-color: #ffffff;
+flex:1;
+margin-right:2em;
+border-radius: 1em;           
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+overflow:hidden;
+height:100%;
+}
+
+#formBody{
+display:flex;
+flex-wrap:wrap;
+height:70%;
+margin:5% 5% 0 5%;
+}
+
+#formBody > label{
+width:40%;
+font-weight:600;
+}
+
+#formBody > input,
+#formBody > select{
+width:40%;
+height:8%;
+border-radius:1em;
+}
+
+#formContainer h3,
+#login h1{
+background-color: #FFC0CB;
+color:#FFFFFF;
+padding: 1em 0 1em 0;
+border-bottom: 1px solid #ddd;
+text-align:center;
+width:100%;
+margin:0;
+}
+
+#identifiers{
+height:40%;
+width:70%;
+display:flex;
+flex-wrap:wrap;
+}
+
+#identifiers label{
+width:60%;
+}
+
+table{
+width:100%;
+border-collapse: collapse;
+padding: 1%;
+}
+
+tbody td{
+padding:1em;
+border-bottom: 1px solid #FFC0CB;
+}
+
+thead th {
+position: sticky;
+top: 0;
+background-color: #FFC0CB;
+color:#FFFFFF;
+padding:1em;
+border-bottom: 1px solid #ddd;
+text-align:left;
+}
+
+#statsContainer{
+display:flex;
+justify-content:space-between;
+height:20VH;
+}
+
+#statsContainer section{
+width:25%;
+height:100%;
+margin-top:auto;
+margin-bottom:auto;
+border-radius: 20px;           
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);  
+overflow:hidden;
+background-color: #ffffff;
+}
+
+#chartBox{
+width:100%;
+height:120%;
+margin-top:2em;
+margin-bottom:2em;
+border-radius: 20px;           
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);  
+overflow:hidden;
+background-color: #ffffff;
+}
+
+#statsContainer h2,
+#chartBox h2{
+background-color: #FFC0CB;
+border-bottom: 1px solid #ddd;
+width:100%;
+padding: 1em 0 1em 0.5em;
+color:#FFFFFF;
+margin:0;
+}
+
+#statsContainer p{
+text-align:right;
+margin:1.5em .8em auto auto;
+font-size:2.2em;
+}
+
+#logout,
+#graphs{
+background-color: #FFFFFF;
+border-radius:1em;
+padding:1em;
+color:#FFC0CB;    
+border:none;
+}
+
+#logout:hover,
+#resetButton:hover,
+#showFilters:hover,
+#addTransaction:hover,
+#applyFilterButton:hover,
+#resetFilterButton:hover,
+#graphs:hover{
+background-color: #FF9AB3;
+color:#FFFFFF;
+}
+
+#resetButton,
+#showFilters{
+background-color: #FFC0CB;
+border: 1px solid #ddd;
+border-radius:1em;
+padding:0.5em 1em 0.5em 1em;
+color:#FFFFFF;    
+width:40%;
+}
+
+#addTransaction{
+margin:auto 22% auto 22%;
+width:50%;
+background-color: #FFC0CB;
+border: 1px solid #ddd;
+border-radius:1em;
+padding:3%;
+color:#FFFFFF;
+}
+
+#buttonContainer{
+display:flex;
+justify-content:space-between;
+align-items:center;
+width:50%;
+margin:auto auto 5% auto;
+}
+
+.filterPanel {
+background-color: #FFFFFF;
+padding: 20px;
+border-radius: 14px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+margin-bottom: 25px;
+display: flex;
+flex-wrap: wrap;
+justify-content:space-between;
+}
+
+.filterPanel > div{
+display:flex;
+width:60%;
+justify-content:center;
+gap:10%;
+margin:4% auto 1% auto;
+}
+
+.filterPanel > div > button{
+color: #FFFFFF;
+width:8%;
+background-color: #FFC0CB;
+border: 1px solid #ddd;
+border-radius:1em;
+padding:1%;
+width:25%;
+}
+
+.hidden{
+display: none;
+}
+
+.filterPanel label {
+display: flex;
+flex-direction: column;
+}
+
+.filterPanel input,
+.filterPanel select{
+padding: 5%;
+border-radius: .5em;
+border: 1px solid #ccc;
+background: #fafafa;
+margin-top:4%;
+}
+
+#login input{
+border-radius: .5em;
+border: 1px solid #ccc;
+background: #fafafa;
+max-width:30%;
+padding:2%;
+margin: 0 0 0 5%;
+}
+
+#login label{
+max-width:10%;
+display:inline-block;
+text-align:left;
+font-weight: 600;
+}
+
+#loginBody div{
+width:100%;
+}
+
+#loginBody{
+height:100VH;
+width:100%;;
+display: flex;
+justify-content: center;
+align-items: center;      
+}
+
+#login{
+text-align:center;
+height:50%;
+width:40%;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+align-items:center;
+border-radius: 20px;           
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);  
+background-color: #ffffff;
+overflow:hidden;
+padding-bottom:1em;
+}
+
+#login button{
+background-color: #FFC0CB;
+border: 1px solid #ddd;
+border-radius:1em;
+padding:1em;
+color:#FFFFFF;    
+width:30%;
+}
+
+#login a:link{
+display:inline;
+color:#FFC0CB;
+}
+
+button{
+cursor: pointer;
+}
+
+#popup{
+background:#FFC0CB;
+background: rgba(0, 0, 0, 0.5);
+width: 100VW;
+height: 100%;
+position:fixed;
+top:0;
+left:0;
+}
+
+#popup h3,
+#popup p{
+margin-bottom:2%;
+}
+
+#popup h3{
+color:#FF9AB3;
+text-decoration:underline;
+}
+
+#popupContainer {
+background: #FFFFFF;
+width: 30%;
+height:15%;
+padding: 1em;
+border-radius: 12px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+text-align: center;
+margin:auto;
+position:relative;
+top:40%;
+}
+
+#popupButton {
+margin-top: 15px;
+padding: 10px 20px;
+background: #FFC0CB;
+color: white;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+
+#popupButton:hover {
+background-color: #FF9AB3;
+}
+
+#timer{
+background-color: #FFC0CB;
+color:#FFFFFF;
+padding:1em;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+margin:auto auto 2% auto;
+text-align:right;
+}
+
+#registerNotLogin:link{
+color:#FFC0CB;
+}
+
+#registerNotLogin:visited{
+color:#FFC0CB;
+}
+
+#registerNotLogin:hover{
+color:#FF9AB3;
+}
+

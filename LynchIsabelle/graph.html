@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Statistics - Finance Manager</title>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Graphical Analysis - Click here to see a graphical representation of your income and expenditure. See
+                where your money goes budget like a pro, and feel like a millionaire. It's effortless with this Finance Tracker.">
+    <meta name="keywords" content="Finances, Tracker, Money, Budget, Income, Expenditure">
+    <meta name="author" content="Isabelle Lynch">
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src = "IsabelleLynch.js" defer></script>
+    
+    <link rel="stylesheet" href="isabelleLynch.css" type = 'text/css'>
+    <link rel="icon" href="favicon.png" type="image/png">
+</head>
+<body data-page = "graph">
+    <header>
+        <nav>
+            <h1></h1>
+            <div>
+                <button type = 'button' id = 'logout'>Logout</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <article id = 'chartBox'>
+          <h2 id = 'ChartHeading'>Income vs Expenditure</h2>
+          <canvas id="chart1"></canvas>
+        </article>
+        <article id = 'chartBox'>
+          <h2 id = 'ChartHeading'>Income</h2>
+          <canvas id="chart2"></canvas>
+        </article>
+        <article id = 'chartBox'>
+          <h2 id = 'ChartHeading'>Expenditure</h2>
+          <canvas id = "chart3"></canvas>
+        </article>
+    </main>
+    <footer id = "timer">
+            <p id = "countdown">Session expires in: 10:00</p>
+    </footer>
+    
+    <div id = "popup" class = "hidden">
+        <div id = "popupContainer">
+            <h3 id = "popupTitle"></h3>
+            <p id = "popupMessage"></p>
+            <button id = "popupButton">Close</button>
+        </div>
+    </div>
+</body>
+</html>

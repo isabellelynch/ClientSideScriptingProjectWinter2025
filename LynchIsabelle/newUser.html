@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Register - Finance Manager</title>
+    
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Register Here, take a look at your spending, learn how to budget like a pro, 
+                and feel like a millionaire. It's effortless with this Finance Tracker.">
+    <meta name="keywords" content="Finances, Tracker, Money, Budget, Income, Expenditure">
+    <meta name="author" content="Isabelle Lynch">
+    
+    <link rel="stylesheet" href="isabelleLynch.css" type = 'text/css'>
+    <link rel="icon" href="favicon.png" type="image/png">
+    
+    <script src = 'IsabelleLynch.js' defer></script>
+  </head>
+  <body data-page = 'newUserBody'>
+    <main id = 'loginBody'>
+        <form id = 'login'> 
+            <h1>Sign Up Here</h1>
+            <div>
+                <label for = 'newUserName'>Name</label> 
+                <input type = 'text' id = 'newUserName'>
+            </div>
+            <div>
+                <label for = 'newUserUsername'>Username</label>
+                <input type = 'text' id = 'newUserUsername'>
+            </div>
+            <div>
+                <label for = 'newUserPassword'>Password</label> 
+                <input type = 'password' id = 'newUserPassword'>
+            </div>
+            <button id = 'newUserButton'>Register</button>    
+        </form>
+    </main>
+    
+    <div id = "popup" class = "hidden">
+        <div id = "popupContainer">
+            <h3 id = "popupTitle">Message Title</h3>
+            <p id = "popupMessage">This is a styled popup message.</p>
+            <button id = "popupButton">Close</button>
+        </div>
+    </div>
+  </body>
+</html>

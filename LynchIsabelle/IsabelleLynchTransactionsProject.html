@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home Page - Finance Manager</title>
+    
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Do you want to manage your finances like a pro? Why not sign up today 
+                and get more out of your money. This website allows you to easily track your income and expenses and 
+                make your money go further.">
+    <meta name="keywords" content="Finances, Tracker, Money, Budget, Income, Expenditure">
+    <meta name="author" content="Isabelle Lynch">
+    
+    <link rel="stylesheet" href="isabelleLynch.css" type = 'text/css'>
+    <link rel="icon" href="favicon.png" type="image/png">
+    
+    <script src = 'IsabelleLynch.js' defer></script>
+  </head>
+  <body data-page = 'index'>
+    <header>
+        <nav>
+            <h1></h1>
+            <div>
+                <button type = 'button' id = 'graphs'>Graphs</button>
+                <button type = 'button' id = 'logout'>Logout</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <article id = 'statsContainer'>
+            <section>
+                <h2>Current Balance</h2>
+                <p></p>
+            </section>
+            
+            <section>
+                <h2>Total Income</h2>
+                <p></p>
+            </section>
+            
+            <section>
+                <h2>Total Expenditure</h2>
+                <p></p>
+            </section>
+        </article>
+      
+        <section id = 'container'>
+            <form id = 'formContainer'>
+                <h3>Add A New Transaction</h3>
+            
+                    <div id = 'formBody'>
+
+                        <label for = 'type'>Type</label>
+                        <select name = 'type' id = 'type'>
+                            <option value = 'income'>Income</option>
+                            <option value = 'expenditure'>Expenditure</option>
+                        </select>
+                        
+                        <label for = 'category'>Category</label>
+                        <div id = 'identifiers'></div>
+
+ 
+                        <label for = 'transactionAmount'>Amount </label>
+                        <input type = 'text' id = 'transactionAmount'><br>
+                
+                        <label for = 'transactionDate'>Date </label>
+                        <input type = 'date' id = 'transactionDate'>
+
+                
+                    </div>
+                    
+                    <button id = 'addTransaction'>Add to Transactions</button>
+            </form>
+            
+            
+            <article id = 'tableContainer'>
+                <table id = 'transactionTable'>
+                    <thead>
+                        <tr>
+                            <th>Transaction ID</th>
+                            <th>Income/Expenditure</th>
+                            <th>Category</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Options</th>   
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </article>
+        </section>
+
+
+        <div class = "filterPanel hidden">
+            <label>Type:
+                <select id="filterType">
+                    <option value="">All</option>
+                    <option value="income">Income</option>
+                    <option value="expenditure">Expenditure</option>
+                </select>
+            </label>
+            <label>Category:
+                <input type="text" id="filter-category" placeholder="Category">
+            </label>
+
+            <label>Min Amount:
+                <input type="number" id="filter-min">
+            </label>
+
+            <label>Max Amount:
+                <input type="number" id="filter-max">
+            </label>
+            
+            <div>
+                <button id="applyFilterButton">Apply Filters</button>
+                <button id="resetFilterButton">Reset Filters</button>
+            </div>
+
+        </div>
+
+
+        <div id = 'buttonContainer'>
+            <button id = 'resetButton'>Reset Page</button>  
+            <button id = "showFilters">Show Filters</button> 
+        </div>
+    </main>
+    <footer id = "timer">
+            <p id = "countdown">Session expires in: 10:00</p>
+    </footer>
+    
+    <div id = "popup" class = "hidden">
+        <div id = "popupContainer">
+            <h3 id = "popupTitle"></h3>
+            <p id = "popupMessage"></p>
+            <button id = "popupButton">Close</button>
+        </div>
+    </div>
+  </body>
+</html>

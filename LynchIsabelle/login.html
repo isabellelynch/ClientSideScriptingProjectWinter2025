@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Login - Finance Manager</title>
+    
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Login Here, take a look at your spending, learn how to budget like a pro, 
+                and feel like a millionaire. It's effortless with this Finance Tracker.">
+    <meta name="keywords" content="Finances, Tracker, Money, Budget, Income, Expenditure">
+    <meta name="author" content="Isabelle Lynch">
+    
+    <link rel="stylesheet" href="isabelleLynch.css" type = 'text/css'>
+    <link rel="icon" href="favicon.png" type="image/png">
+    
+    <script src = 'IsabelleLynch.js' defer></script>
+  </head>
+  
+  <body data-page = 'loginBody'>
+    <main id = 'loginBody'>
+        <form id = 'login'> 
+            <h1>Login</h1>
+            <div>
+                <label for = 'loginUsername'>Username</label>
+                <input type = 'text' id = 'loginUsername'>
+            </div>
+            <div>
+                <label for = 'loginpassword'>Password</label>   
+                <input type = 'password' id = 'loginPassword'>
+            </div>
+            <button id = 'loginButton'>Login</button>     
+            <p>Not already a member ? <a href = '#' id = 'registerNotLogin'>Register Here</a></p>
+        </form>
+    </main>
+    
+    <div id = "popup" class = "hidden">
+        <div id = "popupContainer">
+            <h3 id = "popupTitle"></h3>
+            <p id = "popupMessage"></p>
+            <button id = "popupButton">Close</button>
+        </div>
+    </div>
+  </body>
+</html>
