@@ -11,6 +11,8 @@
     <meta name="keywords" content="Finances, Tracker, Money, Budget, Income, Expenditure">
     <meta name="author" content="Isabelle Lynch">
     
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="isabelleLynch.css" type = 'text/css'>
     <link rel="icon" href="favicon.png" type="image/png">
     
@@ -56,12 +58,12 @@
                             <option value = 'expenditure'>Expenditure</option>
                         </select>
                         
-                        <label for = 'category'>Category</label>
+                        <span id = 'categoryLabel'>Category</span>
                         <div id = 'identifiers'></div>
 
  
                         <label for = 'transactionAmount'>Amount </label>
-                        <input type = 'text' id = 'transactionAmount'><br>
+                        <input type = 'text' id = 'transactionAmount' inputmode = 'decimal' placeholder = '0.00'>
                 
                         <label for = 'transactionDate'>Date </label>
                         <input type = 'date' id = 'transactionDate'>
@@ -104,24 +106,24 @@
             </label>
 
             <label>Min Amount:
-                <input type="number" id="filter-min">
+                <input type="number" id="filter-min" min="0" step="0.01">
             </label>
 
             <label>Max Amount:
-                <input type="number" id="filter-max">
+                <input type="number" id="filter-max" min="0" step="0.01">
             </label>
             
             <div>
-                <button id="applyFilterButton">Apply Filters</button>
-                <button id="resetFilterButton">Reset Filters</button>
+                <button type = "button" id="applyFilterButton">Apply Filters</button>
+                <button type = "button" id="resetFilterButton">Reset Filters</button>
             </div>
 
         </div>
 
 
         <div id = 'buttonContainer'>
-            <button id = 'resetButton'>Reset Page</button>  
-            <button id = "showFilters">Show Filters</button> 
+            <button type = 'button' id = 'resetButton'>Reset Page</button>  
+            <button type = "button" id = "showFilters">Show Filters</button> 
         </div>
     </main>
     <footer id = "timer">
@@ -132,7 +134,7 @@
         <div id = "popupContainer">
             <h3 id = "popupTitle"></h3>
             <p id = "popupMessage"></p>
-            <button id = "popupButton">Close</button>
+            <button type = "button" id = "popupButton">Close</button>
         </div>
     </div>
   </body>

@@ -10,6 +10,8 @@
     <meta name="keywords" content="Finances, Tracker, Money, Budget, Income, Expenditure">
     <meta name="author" content="Isabelle Lynch">
     
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="isabelleLynch.css" type = 'text/css'>
     <link rel="icon" href="favicon.png" type="image/png">
     
@@ -31,15 +33,16 @@
                 <label for = 'newUserPassword'>Password</label> 
                 <input type = 'password' id = 'newUserPassword'>
             </div>
-            <button id = 'newUserButton'>Register</button>    
+            <button id = 'newUserButton'>Register</button>
+            <p>Already a member ? <a href = 'login.html' id = 'backToLogin'>Login Here</a></p>
         </form>
     </main>
     
     <div id = "popup" class = "hidden">
         <div id = "popupContainer">
-            <h3 id = "popupTitle">Message Title</h3>
-            <p id = "popupMessage">This is a styled popup message.</p>
-            <button id = "popupButton">Close</button>
+            <h3 id = "popupTitle"></h3>
+            <p id = "popupMessage"></p>
+            <button type = "button" id = "popupButton">Close</button>
         </div>
     </div>
   </body>

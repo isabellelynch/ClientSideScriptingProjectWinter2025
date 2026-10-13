@@ -1,4 +1,4 @@
-// CSS Document - Isabelle Lynch T00264026 - 04/12/2025
+/* CSS Document - Isabelle Lynch T00264026 - 04/12/2025 */
 *{
 margin:0;
 padding:0;
@@ -13,6 +13,7 @@ color: #333;
 }
 
 #logout,
+#home,
 #showFilters,
 #resetButton,
 #graphs{
@@ -40,18 +41,23 @@ nav div{
 width:30%;
 display:flex;
 justify-content:space-around;
-align-items:right;
+align-items:center;
 }
 
 nav div button{
 width:40%;
 }
 
-canvas{ 
+canvas{
+display:block;
 max-width:50VW;
-max-height:50VH; 
-margin-left:25VW;
-margin-right:25VW;
+max-height:50VH;
+margin:1em auto;
+}
+
+.noData{
+text-align:center;
+padding:2em;
 }
 
 #container{
@@ -62,7 +68,7 @@ margin:3% auto 5% auto;
 }
 
 #tableContainer{
-overflow-y: auto; 
+overflow: auto; 
 border-radius: 1em;           
 box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 height:100%;
@@ -87,7 +93,8 @@ height:70%;
 margin:5% 5% 0 5%;
 }
 
-#formBody > label{
+#formBody > label,
+#categoryLabel{
 width:40%;
 font-weight:600;
 }
@@ -159,9 +166,8 @@ overflow:hidden;
 background-color: #ffffff;
 }
 
-#chartBox{
+.chartBox{
 width:100%;
-height:120%;
 margin-top:2em;
 margin-bottom:2em;
 border-radius: 20px;           
@@ -171,7 +177,7 @@ background-color: #ffffff;
 }
 
 #statsContainer h2,
-#chartBox h2{
+.chartBox h2{
 background-color: #FFC0CB;
 border-bottom: 1px solid #ddd;
 width:100%;
@@ -187,6 +193,7 @@ font-size:2.2em;
 }
 
 #logout,
+#home,
 #graphs{
 background-color: #FFFFFF;
 border-radius:1em;
@@ -196,6 +203,7 @@ border:none;
 }
 
 #logout:hover,
+#home:hover,
 #resetButton:hover,
 #showFilters:hover,
 #addTransaction:hover,
@@ -303,7 +311,7 @@ width:100%;
 
 #loginBody{
 height:100VH;
-width:100%;;
+width:100%;
 display: flex;
 justify-content: center;
 align-items: center;      
@@ -333,7 +341,8 @@ color:#FFFFFF;
 width:30%;
 }
 
-#login a:link{
+#login a:link,
+#login a:visited{
 display:inline;
 color:#FFC0CB;
 }
@@ -365,7 +374,7 @@ text-decoration:underline;
 #popupContainer {
 background: #FFFFFF;
 width: 30%;
-height:15%;
+min-height:15%;
 padding: 1em;
 border-radius: 12px;
 box-shadow: 0 5px 15px rgba(0,0,0,0.25);

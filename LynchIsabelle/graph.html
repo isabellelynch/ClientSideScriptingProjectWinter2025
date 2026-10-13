@@ -13,6 +13,8 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src = "IsabelleLynch.js" defer></script>
     
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="isabelleLynch.css" type = 'text/css'>
     <link rel="icon" href="favicon.png" type="image/png">
 </head>
@@ -21,21 +23,22 @@
         <nav>
             <h1></h1>
             <div>
+                <button type = 'button' id = 'home'>Home</button>
                 <button type = 'button' id = 'logout'>Logout</button>
             </div>
         </nav>
     </header>
     <main>
-        <article id = 'chartBox'>
-          <h2 id = 'ChartHeading'>Income vs Expenditure</h2>
+        <article class = 'chartBox'>
+          <h2 class = 'chartHeading'>Income vs Expenditure</h2>
           <canvas id="chart1"></canvas>
         </article>
-        <article id = 'chartBox'>
-          <h2 id = 'ChartHeading'>Income</h2>
+        <article class = 'chartBox'>
+          <h2 class = 'chartHeading'>Income</h2>
           <canvas id="chart2"></canvas>
         </article>
-        <article id = 'chartBox'>
-          <h2 id = 'ChartHeading'>Expenditure</h2>
+        <article class = 'chartBox'>
+          <h2 class = 'chartHeading'>Expenditure</h2>
           <canvas id = "chart3"></canvas>
         </article>
     </main>
@@ -47,7 +50,7 @@
         <div id = "popupContainer">
             <h3 id = "popupTitle"></h3>
             <p id = "popupMessage"></p>
-            <button id = "popupButton">Close</button>
+            <button type = "button" id = "popupButton">Close</button>
         </div>
     </div>
 </body>
